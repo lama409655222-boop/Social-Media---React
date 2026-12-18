@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+body{
+    background-color: #f8f9fa;
+}
